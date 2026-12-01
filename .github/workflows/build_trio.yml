@@ -222,7 +222,7 @@ jobs:
           # Template for customizing Trio code (as opposed to submodule code)
           # Remove the "#" sign from the beginning of the line below to activate
           #   and then replace the alphanumeric string with your SHA, this SHA is NOT valid
-          curl https://github.com/oddst/Trio/commit/c9ffcbe8430f433166d33fb68126bd77ca94a303.patch | git apply -v --whitespace=fix
+          curl https://github.com/oddst/Trio/commit/27cd585277cfd9a922530d212a6694796f415192.patch | git apply -v --whitespace=fix
           curl https://github.com/oddst/Trio/commit/f8e051cfd1cbfefd6168dbe940b26b51baf26b20.patch | git apply -v --whitespace=fix
           curl https://github.com/oddst/Trio/commit/7189bbc9f7d02e4374f357eda5f1d20f40e6108b.patch | git apply -v --whitespace=fix
 
