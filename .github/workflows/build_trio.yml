@@ -273,8 +273,8 @@ jobs:
           # Remove the "#" sign from the beginning of the line below to activate
           #   and then replace the alphanumeric string with your SHA, this SHA is NOT valid
           curl https://github.com/nightscout/Trio/commit/7cba2a5f1e1c81dcb52c1bb343ccceedcf34d423.patch | git apply -v --whitespace=fix
-          curl https://github.com/nightscout/Trio/commit/e9e344caabf94aa2252e6c3e84615dcaf02a8a47.patch | git apply -v --whitespace=fix
-          curl https://github.com/nightscout/Trio/commit/458aad2e5ec29aeacc0311b14b64427fe82f7b22.patch | git apply -v --whitespace=fix
+          curl https://github.com/nightscout/Trio/commit/8f25b6930b4bdd18b07ae8854e806762b604eb6f.patch | git apply -v --whitespace=fix
+          curl https://github.com/nightscout/Trio/commit/851cfcbe640054b47638450293837e068951b993.patch | git apply -v --whitespace=fix
 
 
           # Download and apply Submodule patches from GitHub:
