@@ -272,9 +272,9 @@ jobs:
           # Template for customizing Trio code (as opposed to submodule code)
           # Remove the "#" sign from the beginning of the line below to activate
           #   and then replace the alphanumeric string with your SHA, this SHA is NOT valid
-          curl https://github.com/nightscout/Trio/commit/7cba2a5f1e1c81dcb52c1bb343ccceedcf34d423.patch | git apply -v --whitespace=fix
-          curl https://github.com/nightscout/Trio/commit/7cba2a5f1e1c81dcb52c1bb343ccceedcf34d423.patch | git apply -v --whitespace=fix
-          curl https://github.com/nightscout/Trio/commit/7cba2a5f1e1c81dcb52c1bb343ccceedcf34d423.patch | git apply -v --whitespace=fix
+          curl https://github.com/nightscout/Trio/commit/c984ff1dc09fc11a83fd89ffec555f8b057e38de.patch | git apply -v --whitespace=fix
+          curl https://github.com/nightscout/Trio/commit/831ad95738e089c344c5b220348bc1a7ab02c0ea.patch | git apply -v --whitespace=fix
+          curl https://github.com/nightscout/Trio/commit/e66a8f58c233368013b925625531e29e8ba39390.patch | git apply -v --whitespace=fix
 
           # Download and apply Submodule patches from GitHub:
           # Template for customizing submodules (you must edit the submodule name)
