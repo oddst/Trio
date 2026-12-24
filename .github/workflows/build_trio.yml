@@ -230,7 +230,7 @@ jobs:
   build:
     name: Build
     needs: [check_status]
-    runs-on: xcode-27
+    runs-on: xcode-27-xlarge
     permissions:
       contents: write
     outputs:
